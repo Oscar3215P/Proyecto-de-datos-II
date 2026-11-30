@@ -1,0 +1,6 @@
+polars
+lightgbm
+statsmodels
+scikit-learn
+matplotlib
+kagglehub
